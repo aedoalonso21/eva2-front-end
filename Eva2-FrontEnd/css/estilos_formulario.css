@@ -1,0 +1,81 @@
+body {
+    background-color: #e5e5e5;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor {
+    width: 1300px;
+    margin-top: 40px;
+    border: solid #555555 4px;
+    padding: 0;
+    background-color: #d0d0d0;
+}
+
+.barra {
+    border-bottom: solid #555555 4px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.barra input {
+    width: 100%;
+    border: solid #333333 2px;
+}
+
+.formulario {
+    margin: 25px;
+    padding: 45px;
+    border: solid #555555 4px;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+
+.form-label {
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.form-control {
+    border: solid #333333 3px;
+    border-radius: 0;
+    height: 32px;
+    padding: 3px 8px;
+}
+
+.btn {
+    border-radius: 0;
+    border: solid #333333 3px;
+    margin-left: 15px;
+    padding: 5px 22px;
+    font-weight: bold;
+}
+
+.inputInvalido {
+    border: solid red 2px;
+    background-color: rgb(217, 200, 215);
+}
+
+#mensaje {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.row {
+    margin-bottom: 15px;
+}
+
+.texto-error {
+    color: red;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 4px;
+    min-height: 20px;
+}
